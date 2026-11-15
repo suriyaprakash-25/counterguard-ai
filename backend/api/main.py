@@ -41,6 +41,8 @@ logger = logging.getLogger(__name__)
 from backend.services.monitoring_scheduler import monitoring_scheduler
 
 
+import utils.transport
+import utils.session
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     # Startup
